@@ -1,0 +1,107 @@
+{
+  "title": "Cat Commando",
+  "language": [
+    "en"
+  ],
+  "hook": "Brave cat battles mutant hordes",
+  "game_overview": "Command an armed cartoon cat across an abandoned city, auto-firing upgradeable weapons through ten mutant waves to defeat the Giant Rat King.",
+  "artstyle": "cartoon",
+  "genre": "shooting",
+  "winning_condition": "Survive all 10 escalating enemy waves in the Abandoned City and defeat the Giant Rat King boss (or defeat the boss directly in Boss Challenge).",
+  "losing_condition": "The Commando Cat's health bar drops to zero without a Tactical Revive remaining.",
+  "player_mode": "single_player",
+  "supported_orientations": [
+    "any"
+  ],
+  "input_methods": [
+    "touch",
+    "mouse",
+    "keyboard"
+  ],
+  "score_options": {
+    "score_type": "points",
+    "score_order": "higher_is_better"
+  },
+  "low_end_device_support": true,
+  "mobile_playable": true,
+  "tv_playable": false,
+  "content_descriptors": [
+    "violence"
+  ],
+  "controls": [
+    {
+      "input": "W / A / S / D / Arrow Keys / Touch: Left-thumb floating stick (analog)",
+      "action": "Move the Commando Cat smoothly in 360 degrees while automatically aiming and firing at the nearest enemy."
+    },
+    {
+      "input": "Space / E / Touch: Right-thumb Special Ability (tap)",
+      "action": "Detonate a Tactical Blast / Overdrive Burst around the player when the ability gauge is full."
+    },
+    {
+      "input": "P / Escape / Tap Pause Button",
+      "action": "Pause gameplay to inspect active upgrades or toggle Music, SFX, and Vibration."
+    }
+  ],
+  "sections": [
+    {
+      "title": "Touch Controls Plan",
+      "content": "Left thumb operates a responsive floating analog stick anywhere on the left half of the screen for 360-degree movement while the cat auto-aims and fires at the closest enemy. Right thumb has one compact momentary tap button for the charged Special Ability (Tactical Blast), leaving the playfield clear and unobstructed across both portrait and landscape viewports.",
+      "summary": "Floating left-thumb analog stick with auto-aim fire and a single right-thumb Special Ability tap button."
+    },
+    {
+      "title": "Design Pillars",
+      "content": "1. Instant Arcade Joy: Smooth auto-aim shooting lets players focus on dodging, positioning, and kiting swarms immediately. 2. Expressive Cartoon Polish: Richly illustrated sprites, animated scarf/ears/tail cues, muzzle flashes, shell casings, and non-graphic cartoon blasts. 3. Synergistic Build Crafting: Stacking roguelite level-up cards transforms three distinct firearms into screen-clearing combos.",
+      "summary": "Accessible one-thumb action, expressive cartoon spectacle, and synergistic roguelite builds."
+    },
+    {
+      "title": "Core Loop",
+      "content": "Enter the Abandoned City arena equipped with your chosen firearm and costume -> Move continuously to kite encroaching mutant swarms while automatically firing at the nearest target -> Smash wooden crates and detonate explosive barrels for tactical crowd control -> Vacuum dropped XP crystals and gold coins -> Level up to pause the action and choose 1 of 3 random stackable upgrade cards -> Conquer Waves 1-9 and defeat the Giant Rat King boss on Wave 10 -> Spend earned coins on weapon unlocks, damage upgrades, permanent stat boosts, and costumes.",
+      "summary": "Move, auto-fire, collect XP and coins, draft upgrades, survive 10 waves, and topple the boss."
+    },
+    {
+      "title": "Core Mechanics",
+      "content": "1. Three Distinct Firearms: Tactical Pistol (crisp balanced fire rate and high crit), Scatter Shotgun (5-pellet wide spread with heavy knockback), and Rapid Machine Gun (high-RPM bullet stream with ejecting brass shells). 2. Destructible Arena Props: Wooden crates shatter into health medkits, coins, or magnet surges; red hazard barrels detonate in chain-reaction cartoon shockwaves damaging nearby enemies. 3. Roguelite Upgrade Deck: 15 stackable cards including Bullet Damage, Fire Rate, Swift Paws, Max HP, Double/Triple Shot, Explosive Rounds, Ricochet, Piercing, Auto-Heal, Magnet Range, Energy Shield, Orbiting Blades, Chain Lightning, Frost Slow, and Companion Mini-Drone. 4. Tactical Blast Special: Charges from enemy eliminations and triggers a radial shockwave clearing projectiles and pushing back swarms.",
+      "summary": "Auto-aim firearms, destructible cover, stacking level-up cards, and charged Special Ability."
+    },
+    {
+      "title": "Characters & Enemies",
+      "content": "Hero: Commando Cat — chibi-heroic semi-realistic cartoon orange tabby cat with fierce golden-yellow eyes, glossy blue-lens dark goggles, flowing split-tail crimson scarf, olive-camo tactical uniform with hip ammo pouches, knee pads, fingerless gloves, chunky laced boots, tactical backpack with cyan status light, and a pulsing golden-orange ground Selection Ring, featuring fluid velocity-coupled IDLE/WALK/RUN/SHOOT/HURT/DEATH spritesheet transitions and unlockable coin costumes (Standard Commando, Arctic Spec-Ops, Midnight Stealth, Golden Veteran). Normal & Elite Enemies: (1) Mutant Rat — pack swarm chaser; (2) Swift Dasher Rat — rapid sprinter with speed streaks; (3) Giant Spider — organic textured arachnid with 8 independently stepping articulated legs using tetrapod crawling gait and telegraphed venom globs; (4) Armored Cockroach — heavy chitin tank with knockback resistance; (5) Attack Bot — mechanized shooter with plasma charge cues. Boss (Wave 10 & Boss Challenge): Giant Rat King — towering battle-scarred armored tyrant with crimson threat aura, dust footsteps, and clearly telegraphed Charge Slams, Radial Shockwaves, and Rat Swarm summons.",
+      "summary": "Chibi-heroic orange tabby Commando Cat with golden selection ring versus crawling Giant Spiders, mutant swarms, and the Giant Rat King."
+    },
+    {
+      "title": "Movement & Scrolling Alignment",
+      "content": "Scrolling Axis: Multi-Directional (Free XY) omnidirectional movement across a 2200x2200 Abandoned City battlefield. Asset Orientation Baseline: Oblique 3/4 top-down perspective using Flip-Rigid 2D facing with horizontal hysteresis and flip-debounce to prevent flicker, paired with tight alpha-bounds foot anchoring, speed-coupled 16-frame RUN playback that never freezes while shooting on the move, and smoothly interpolated 360-degree weapon aim alignment. Movement Physics: Responsive analog joystick and normalized 8-way keyboard velocity with snappy acceleration/deceleration, iterative rounded-AABB corner-gliding collision around all obstacles, and soft knockback impulse decay. Camera Behavior: Critically-damped smooth follow-camera with subtle movement/aim look-ahead, clamped arena bounds, and layered directional micro-shake.",
+      "summary": "Oblique 3/4 top-down free-roaming arena with speed-coupled stride animation, corner-gliding collision, and look-ahead camera."
+    },
+    {
+      "title": "Visual Hierarchy & Layering",
+      "content": "Layer Separation: The post-apocalyptic Abandoned City floor combines a seamless hand-painted cracked asphalt ground texture layered with weathered potholes, peeling yellow lane markings, faded crosswalks, cast-iron drainage grates, tiled concrete sidewalks with sprouting curb weeds and scattered debris, and a dimensional layered-stone central civic roundabout. Landmarks & Lighting: Damaged brick storefronts with broken windows, destroyed abandoned cars, swaying planter trees, concrete barricades, crates, and hazard barrels sit grounded with dark contact shadows, soft directional cast shadows, and subtle foundation ambient occlusion. Cool twilight-blue ambient lighting contrasts against dynamic warm amber-orange streetlight pools with soft falloff, subtle battlefield edge fog, brief muzzle-flash ground illumination, restrained bloom on crystals and blasts, subtle 2.5D roof/smoke parallax, and drifting leaves, smoke plumes, and electrical sparks. HUD: A sleek tactical military HUD pairs a trailing-damage modern health bar, crisp XP/Level/Wave/Score readouts, equipped weapon badge, and an SVG circular-charging Special Blast button.",
+      "summary": "Semi-realistic 2.5D post-apocalyptic city, warm-vs-cool cinematic lighting, articulated shadows/AO, and tactical military HUD."
+    },
+    {
+      "title": "Fairness Tools",
+      "content": "Enemies spawn outside a safe buffer radius with subtle edge warning arrows for bosses and elites. Boss special attacks show 1.0-second pulsing red danger telegraphs before firing. Taking damage grants brief invulnerability frames with crisp white flash feedback to prevent instant multi-hit defeats. A visible targeting reticle softly highlights the auto-aimed enemy so players always know their firing line.",
+      "summary": "Clear telegraphs, off-screen boss indicators, brief invulnerability frames, and readable magnet feedback."
+    },
+    {
+      "title": "Juice & Game Feel",
+      "content": "Anticipation/Input Juice: Velocity-driven squash-and-stretch run bounce, idle breathing, multi-segment wind-fluttering red scarf ribbon, footstep and sharp-turn dust puffs, and spring-damper weapon kickback recoil. State Change Juice: Rising level-up light pillar, rotating hexagonal Energy Shield with absorb ripples and shatter bursts, Orbiting Blade motion-blur slash smears, jagged forked Chain Lightning arcs, shimmering Frost Slow ice rings, hovering Mini-Drone thruster beams, and magnetized loot trails with sparkle pops and HUD counter bounce. Impact/Resolution Juice: Weapon-tailored multi-frame cartoon muzzle flashes, bouncing brass shells with glint trails, tapered projectile ribbons, ricochet/piercing flashes, enemy elastic hit wobble and cartoon shrink-pop defeats, multi-stage cel-shaded cartoon explosions with cooling scorch decals, animated boss charge-lane and radial telegraphs, micro hit-stop, scaled directional camera shake, optional haptics, and a slow-motion chain-explosion confetti finale upon defeating the Giant Rat King.",
+      "summary": "Expressive character motion, weapon-tailored muzzle flares, cel-shaded explosions, upgrade VFX, hit-stop, and boss fireworks."
+    },
+    {
+      "title": "Progression & Game Modes",
+      "content": "Three Playable Modes: (1) Campaign Mode (Abandoned City — 10 escalating waves ending in the Giant Rat King boss); (2) Endless Survival (infinite scaling waves tracking personal best score and wave); (3) Boss Challenge (direct showdown against the Giant Rat King with starting upgrade draft). Persistent Local Storage Progression: Earn non-staked virtual coins during runs and from claimable Daily Missions & Achievements to unlock the Shotgun and Machine Gun, upgrade weapon damage tiers, boost permanent Starting HP and Movement Speed, and unlock character costumes. Optional free Tactical Supply Drops provide a once-per-run Revive, Bonus Upgrade Reroll, or Coin Crate boost with zero real-money transactions.",
+      "summary": "Campaign, Endless Survival, and Boss Challenge backed by local coin progression and daily missions."
+    },
+    {
+      "title": "Accessibility",
+      "content": "Separate Settings toggles for Background Music, Sound Effects, and Vibration haptics. Clear bold cartoon typography with dark outlines for readability on small mobile screens, high-contrast enemy silhouettes and telegraphs, and full support for touch, mouse, and keyboard play.",
+      "summary": "Independent audio/haptics toggles, readable high-contrast UI, and flexible desktop/touch controls."
+    },
+    {
+      "title": "Structural Integrity",
+      "content": "Home Screen features an animated Commando Cat showcase with functional Play (Mode Select), Armory (Weapons & Upgrades), Hero (Costumes & Permanent Stats), Missions (Daily Missions & Achievements), and Settings modals. Engine runs a delta-time 60 FPS HTML5 Canvas loop with object pooling for projectiles, particles, damage popups, and pickups, plus Web Audio API synthesized combat sound effects layered over background music.",
+      "summary": "Polished mobile-arcade menu hub, seamless transitions, object pooling, and 60 FPS canvas loop."
+    }
+  ]
+}
